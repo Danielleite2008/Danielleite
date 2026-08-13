@@ -14,6 +14,6 @@ Sou estudante de **Ciência da Computação** na Universidade Federal de Campina
 ## Contato
 
 - [LinkedIn](https://linkedin.com/in/Danielleite2008)
-- [CV]()
+- [CV](https://github.com/Danielleite2008/Danielleite/blob/main/docs/curriculo.pdf)
 - Email: daniel2008leite@gmail.com
 
